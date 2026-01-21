@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quick Start Guide - Moongate Academy</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            line-height: 1.6;
+            background: #f8f9fa;
+            color: #2a3548;
+            padding: 2rem;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 3rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            color: #2d5280;
+            margin-bottom: 1rem;
+        }
+        
+        h2 {
+            font-size: 1.75rem;
+            color: #3d6ba3;
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+            border-bottom: 2px solid #e8ecf1;
+            padding-bottom: 0.5rem;
+        }
+        
+        h3 {
+            font-size: 1.25rem;
+            color: #2d5280;
+            margin-top: 1.5rem;
+            margin-bottom: 0.75rem;
+        }
+        
+        p {
+            margin-bottom: 1rem;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 1rem 2rem;
+            background: #2d5280;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            margin-top: 1rem;
+            transition: background 0.3s;
+        }
+        
+        .btn:hover {
+            background: #3d6ba3;
+        }
+        
+        .feature-box {
+            background: #f4f6f8;
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin: 1rem 0;
+            border-left: 4px solid #e8963e;
+        }
+        
+        code {
+            background: #f4f6f8;
+            padding: 0.25rem 0.5rem;
+            border-radius: 4px;
+            font-family: 'Courier New', monospace;
+            font-size: 0.9rem;
+        }
+        
+        ol, ul {
+            margin-left: 2rem;
+            margin-bottom: 1rem;
+        }
+        
+        li {
+            margin-bottom: 0.5rem;
+        }
+        
+        .warning {
+            background: #fff3cd;
+            border-left: 4px solid #f39c12;
+            padding: 1rem;
+            margin: 1rem 0;
+            border-radius: 4px;
+        }
+        
+        .success {
+            background: #d4edda;
+            border-left: 4px solid #27ae60;
+            padding: 1rem;
+            margin: 1rem 0;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 Quick Start Guide</h1>
+        <p style="font-size: 1.125rem; color: #6b7c93;">Welcome to Moongate Academy - Your Gateway to Geospatial Excellence</p>
+        
+        <h2>📋 Getting Started (5 Minutes)</h2>
+        
+        <h3>Step 1: Open the Platform</h3>
+        <ol>
+            <li>Ensure all files are in the same directory structure</li>
+            <li>Open <code>index.html</code> in a modern web browser (Chrome, Firefox, Safari, or Edge)</li>
+            <li>You should see the Moongate Academy homepage</li>
+        </ol>
+        
+        <div class="success">
+            <strong>✅ Success!</strong> If you see the hero section with "Master the Art of Geospatial Intelligence", you're all set!
+        </div>
+        
+        <h3>Step 2: Test with Demo Data</h3>
+        <ol>
+            <li>Open browser Developer Tools (F12 or right-click → Inspect)</li>
+            <li>Go to the Console tab</li>
+            <li>Type: <code>quickEnrollDemo()</code> and press Enter</li>
+            <li>This will:
+                <ul>
+                    <li>Automatically sign you in</li>
+                    <li>Enroll you in 3 courses with progress</li>
+                    <li>Generate 1 completion certificate</li>
+                </ul>
+            </li>
+        </ol>
+        
+        <div class="feature-box">
+            <strong>💡 Pro Tip:</strong> After running the demo, navigate to "My Progress" to see your enrolled courses and "Certificates" to view your earned certificate!
+        </div>
+        
+        <h2>🎯 Key Features to Explore</h2>
+        
+        <h3>1. Course Catalog</h3>
+        <p>Browse 6 professional GIS courses with detailed information:</p>
+        <ul>
+            <li>Click any course card to view full details</li>
+            <li>See curriculum, datasets, and instructor info</li>
+            <li>Use filters to find courses by category, level, or popularity</li>
+        </ul>
+        
+        <h3>2. User Authentication</h3>
+        <p>Click "Sign In" to simulate authentication:</p>
+        <ul>
+            <li>Default profile is pre-filled</li>
+            <li>Access your account settings</li>
+            <li>View billing information (placeholder)</li>
+        </ul>
+        
+        <h3>3. Progress Tracking</h3>
+        <p>Monitor your learning journey:</p>
+        <ul>
+            <li>View completion statistics</li>
+            <li>Track active courses</li>
+            <li>See total learning hours</li>
+        </ul>
+        
+        <h3>4. Theme Toggle</h3>
+        <p>Switch between light and dark modes:</p>
+        <ul>
+            <li>Click the sun/moon icon in the navigation</li>
+            <li>Your preference is saved automatically</li>
+        </ul>
+        
+        <h2>🔧 Console Commands (Advanced)</h2>
+        
+        <p>Try these commands in the browser console:</p>
+        
+        <div class="feature-box">
+            <code>quickEnrollDemo()</code> - Load demo data<br><br>
+            <code>enrollCourse('gis-101')</code> - Enroll in GIS 101<br><br>
+            <code>navigateToSection('courses')</code> - Go to courses page<br><br>
+            <code>openCourseDetail('python-gis')</code> - Open Python course details
+        </div>
+        
+        <h2>📱 Responsive Design</h2>
+        
+        <p>Test the platform on different screen sizes:</p>
+        <ul>
+            <li><strong>Desktop:</strong> Full layout with all features</li>
+            <li><strong>Tablet:</strong> Adapted grid layouts</li>
+            <li><strong>Mobile:</strong> Hamburger menu and stacked layouts</li>
+        </ul>
+        
+        <div class="warning">
+            <strong>⚠️ Note:</strong> This is Phase 1 with simulated backend. Authentication, payments, and downloads are placeholders for demonstration purposes.
+        </div>
+        
+        <h2>💾 Data Persistence</h2>
+        
+        <p>Your data is stored in browser localStorage:</p>
+        <ul>
+            <li><strong>User profile</strong> - Persists between sessions</li>
+            <li><strong>Course progress</strong> - Saved automatically</li>
+            <li><strong>Theme preference</strong> - Remembers your choice</li>
+        </ul>
+        
+        <p>To reset all data: Open console and type <code>localStorage.clear()</code></p>
+        
+        <h2>🐛 Troubleshooting</h2>
+        
+        <h3>Platform not loading?</h3>
+        <ul>
+            <li>Check that all files are in the correct directory structure</li>
+            <li>Ensure you're using a modern browser</li>
+            <li>Try hard refresh: Ctrl+Shift+R (Windows) or Cmd+Shift+R (Mac)</li>
+        </ul>
+        
+        <h3>Styles not applying?</h3>
+        <ul>
+            <li>Verify <code>css/styles.css</code> exists</li>
+            <li>Check browser console for errors</li>
+            <li>Clear browser cache</li>
+        </ul>
+        
+        <h3>JavaScript not working?</h3>
+        <ul>
+            <li>Verify <code>js/app.js</code> exists</li>
+            <li>Check browser console for errors</li>
+            <li>Ensure JavaScript is enabled in browser settings</li>
+        </ul>
+        
+        <h2>📖 Full Documentation</h2>
+        
+        <p>For complete documentation, see <code>README.md</code> which includes:</p>
+        <ul>
+            <li>Detailed feature list</li>
+            <li>Technical architecture</li>
+            <li>Customization guide</li>
+            <li>Future roadmap</li>
+        </ul>
+        
+        <div class="success">
+            <strong>🎓 Ready to Learn?</strong> Start exploring courses and build your geospatial expertise!
+        </div>
+        
+        <a href="index.html" class="btn">Launch Moongate Academy →</a>
+    </div>
+</body>
+</html>

@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moongate Academy - Advanced GIS & Remote Sensing Education</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;900&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="nav-brand">
+                <img src="images/moongate-academy.svg" alt="Moongate Academy Logo" class="logo" id="logo">
+                <span class="brand-text">Moongate Academy</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+                <li><a href="#courses" class="nav-link" data-section="courses">Courses</a></li>
+                <li><a href="#progress" class="nav-link" data-section="progress">My Progress</a></li>
+                <li><a href="#certificates" class="nav-link" data-section="certificates">Certificates</a></li>
+                <li><a href="#account" class="nav-link" data-section="account">Account</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="btn-icon" id="themeToggle" aria-label="Toggle theme">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                </button>
+                <button class="btn-primary" id="authButton">Sign In</button>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Home Section -->
+        <section id="home" class="section section-home active">
+            <div class="hero">
+                <div class="hero-background"></div>
+                <div class="container hero-container">
+                    <div class="hero-content">
+                        <h1 class="hero-title">
+                            <span class="title-line">Master the Art of</span>
+                            <span class="title-line accent">Geospatial Intelligence</span>
+                        </h1>
+                        <p class="hero-subtitle">Advanced GIS, remote sensing, and drone data analytics for the modern spatial professional</p>
+                        <div class="hero-actions">
+                            <button class="btn-hero btn-hero-primary" data-action="explore-courses">Explore Courses</button>
+                            <button class="btn-hero btn-hero-secondary" data-action="watch-demo">Watch Demo</button>
+                        </div>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-card">
+                            <div class="stat-number">12+</div>
+                            <div class="stat-label">Expert Courses</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">2.4K</div>
+                            <div class="stat-label">Active Learners</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">98%</div>
+                            <div class="stat-label">Satisfaction Rate</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Featured Courses Preview -->
+            <div class="container featured-section">
+                <div class="section-header">
+                    <h2 class="section-title">Featured Courses</h2>
+                    <button class="btn-text" data-action="view-all-courses">View All →</button>
+                </div>
+                <div class="course-grid" id="featuredCourses">
+                    <!-- Courses will be dynamically loaded -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Courses Section -->
+        <section id="courses" class="section section-courses">
+            <div class="container">
+                <div class="section-header-full">
+                    <h2 class="section-title-large">Course Catalog</h2>
+                    <p class="section-description">Comprehensive programs designed by industry experts for professionals and students</p>
+                </div>
+
+                <!-- Filters -->
+                <div class="course-filters">
+                    <div class="filter-group">
+                        <label class="filter-label">Category</label>
+                        <select class="filter-select" id="categoryFilter">
+                            <option value="all">All Categories</option>
+                            <option value="gis">GIS Fundamentals</option>
+                            <option value="remote-sensing">Remote Sensing</option>
+                            <option value="drone">Drone Technology</option>
+                            <option value="advanced">Advanced Analytics</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label class="filter-label">Level</label>
+                        <select class="filter-select" id="levelFilter">
+                            <option value="all">All Levels</option>
+                            <option value="beginner">Beginner</option>
+                            <option value="intermediate">Intermediate</option>
+                            <option value="advanced">Advanced</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label class="filter-label">Sort By</label>
+                        <select class="filter-select" id="sortFilter">
+                            <option value="popular">Most Popular</option>
+                            <option value="newest">Newest</option>
+                            <option value="rating">Highest Rated</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Course Catalog -->
+                <div class="course-catalog" id="courseCatalog">
+                    <!-- Courses will be dynamically loaded -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Progress Section -->
+        <section id="progress" class="section section-progress">
+            <div class="container">
+                <div class="section-header-full">
+                    <h2 class="section-title-large">My Learning Progress</h2>
+                    <p class="section-description">Track your journey and celebrate achievements</p>
+                </div>
+
+                <!-- Overall Stats -->
+                <div class="progress-overview">
+                    <div class="progress-card">
+                        <div class="progress-card-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                            </svg>
+                        </div>
+                        <div class="progress-card-content">
+                            <div class="progress-card-value" id="completedCourses">0</div>
+                            <div class="progress-card-label">Courses Completed</div>
+                        </div>
+                    </div>
+                    <div class="progress-card">
+                        <div class="progress-card-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                                <path d="M2 17l10 5 10-5M2 12l10 5 10-5"></path>
+                            </svg>
+                        </div>
+                        <div class="progress-card-content">
+                            <div class="progress-card-value" id="inProgressCourses">0</div>
+                            <div class="progress-card-label">In Progress</div>
+                        </div>
+                    </div>
+                    <div class="progress-card">
+                        <div class="progress-card-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="9 11 12 14 22 4"></polyline>
+                                <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
+                            </svg>
+                        </div>
+                        <div class="progress-card-content">
+                            <div class="progress-card-value" id="totalLessons">0</div>
+                            <div class="progress-card-label">Lessons Completed</div>
+                        </div>
+                    </div>
+                    <div class="progress-card">
+                        <div class="progress-card-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 16 14"></polyline>
+                            </svg>
+                        </div>
+                        <div class="progress-card-content">
+                            <div class="progress-card-value" id="totalHours">0h</div>
+                            <div class="progress-card-label">Learning Time</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Active Courses -->
+                <div class="active-courses">
+                    <h3 class="subsection-title">Continue Learning</h3>
+                    <div class="active-courses-list" id="activeCoursesList">
+                        <!-- Active courses will be dynamically loaded -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certificates Section -->
+        <section id="certificates" class="section section-certificates">
+            <div class="container">
+                <div class="section-header-full">
+                    <h2 class="section-title-large">My Certificates</h2>
+                    <p class="section-description">Professional credentials to showcase your expertise</p>
+                </div>
+
+                <div class="certificates-grid" id="certificatesGrid">
+                    <!-- Certificates will be dynamically loaded -->
+                </div>
+
+                <div class="empty-state" id="certificatesEmpty">
+                    <svg width="120" height="120" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                        <polyline points="14 2 14 8 20 8"></polyline>
+                        <line x1="16" y1="13" x2="8" y2="13"></line>
+                        <line x1="16" y1="17" x2="8" y2="17"></line>
+                        <polyline points="10 9 9 9 8 9"></polyline>
+                    </svg>
+                    <h3>No Certificates Yet</h3>
+                    <p>Complete your first course to earn a professional certificate</p>
+                    <button class="btn-primary" data-action="explore-courses">Browse Courses</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Account Section -->
+        <section id="account" class="section section-account">
+            <div class="container">
+                <div class="account-layout">
+                    <!-- Sidebar -->
+                    <aside class="account-sidebar">
+                        <nav class="account-nav">
+                            <button class="account-nav-item active" data-tab="profile">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                                    <circle cx="12" cy="7" r="4"></circle>
+                                </svg>
+                                Profile
+                            </button>
+                            <button class="account-nav-item" data-tab="preferences">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="3"></circle>
+                                    <path d="M12 1v6m0 6v6M4.22 4.22l4.24 4.24m5.08 5.08l4.24 4.24M1 12h6m6 0h6M4.22 19.78l4.24-4.24m5.08-5.08l4.24-4.24"></path>
+                                </svg>
+                                Preferences
+                            </button>
+                            <button class="account-nav-item" data-tab="billing">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect>
+                                    <line x1="1" y1="10" x2="23" y2="10"></line>
+                                </svg>
+                                Billing
+                            </button>
+                            <button class="account-nav-item" data-tab="security">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                                    <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                                </svg>
+                                Security
+                            </button>
+                        </nav>
+                    </aside>
+
+                    <!-- Content Area -->
+                    <div class="account-content">
+                        <!-- Profile Tab -->
+                        <div class="account-tab active" id="profileTab">
+                            <h3 class="account-title">Profile Information</h3>
+                            <form class="account-form" id="profileForm">
+                                <div class="form-group-row">
+                                    <div class="form-group">
+                                        <label class="form-label">First Name</label>
+                                        <input type="text" class="form-input" id="firstName" value="John" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label class="form-label">Last Name</label>
+                                        <input type="text" class="form-input" id="lastName" value="Doe" required>
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label">Email</label>
+                                    <input type="email" class="form-input" id="email" value="john.doe@example.com" required>
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label">Professional Title</label>
+                                    <input type="text" class="form-input" id="title" value="GIS Analyst">
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label">Organization</label>
+                                    <input type="text" class="form-input" id="organization" value="">
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label">Bio</label>
+                                    <textarea class="form-textarea" id="bio" rows="4"></textarea>
+                                </div>
+                                <button type="submit" class="btn-primary">Save Changes</button>
+                            </form>
+                        </div>
+
+                        <!-- Preferences Tab -->
+                        <div class="account-tab" id="preferencesTab">
+                            <h3 class="account-title">Learning Preferences</h3>
+                            <form class="account-form">
+                                <div class="form-group">
+                                    <label class="form-label">Email Notifications</label>
+                                    <div class="checkbox-group">
+                                        <label class="checkbox-label">
+                                            <input type="checkbox" class="checkbox-input" checked>
+                                            <span>Course updates and announcements</span>
+                                        </label>
+                                        <label class="checkbox-label">
+                                            <input type="checkbox" class="checkbox-input" checked>
+                                            <span>New course recommendations</span>
+                                        </label>
+                                        <label class="checkbox-label">
+                                            <input type="checkbox" class="checkbox-input">
+                                            <span>Marketing and promotional content</span>
+                                        </label>
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label">Language</label>
+                                    <select class="form-select">
+                                        <option value="en">English</option>
+                                        <option value="es">Spanish</option>
+                                        <option value="fr">French</option>
+                                    </select>
+                                </div>
+                                <button type="submit" class="btn-primary">Save Preferences</button>
+                            </form>
+                        </div>
+
+                        <!-- Billing Tab -->
+                        <div class="account-tab" id="billingTab">
+                            <h3 class="account-title">Billing & Subscription</h3>
+                            <div class="billing-info">
+                                <div class="billing-card">
+                                    <div class="billing-status">
+                                        <span class="status-badge status-active">Active</span>
+                                        <h4>Professional Plan</h4>
+                                    </div>
+                                    <div class="billing-details">
+                                        <div class="billing-item">
+                                            <span class="billing-label">Monthly Price</span>
+                                            <span class="billing-value">$49.99/mo</span>
+                                        </div>
+                                        <div class="billing-item">
+                                            <span class="billing-label">Next Billing Date</span>
+                                            <span class="billing-value">February 21, 2026</span>
+                                        </div>
+                                        <div class="billing-item">
+                                            <span class="billing-label">Payment Method</span>
+                                            <span class="billing-value">•••• •••• •••• 4242</span>
+                                        </div>
+                                    </div>
+                                    <div class="billing-actions">
+                                        <button class="btn-secondary">Update Payment Method</button>
+                                        <button class="btn-text-danger">Cancel Subscription</button>
+                                    </div>
+                                </div>
+
+                                <div class="payment-placeholder">
+                                    <h4>Payment Integration</h4>
+                                    <p>This is a placeholder for payment gateway integration. In production, this would connect to:</p>
+                                    <ul>
+                                        <li>Stripe for card payments</li>
+                                        <li>PayPal for alternative payments</li>
+                                        <li>Bank transfers for enterprise clients</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Security Tab -->
+                        <div class="account-tab" id="securityTab">
+                            <h3 class="account-title">Security Settings</h3>
+                            <form class="account-form">
+                                <div class="form-group">
+                                    <label class="form-label">Current Password</label>
+                                    <input type="password" class="form-input" placeholder="Enter current password">
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label">New Password</label>
+                                    <input type="password" class="form-input" placeholder="Enter new password">
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label">Confirm New Password</label>
+                                    <input type="password" class="form-input" placeholder="Confirm new password">
+                                </div>
+                                <button type="submit" class="btn-primary">Update Password</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Course Detail Modal -->
+    <div class="modal" id="courseModal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" aria-label="Close modal">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+            <div class="modal-body" id="courseModalBody">
+                <!-- Content will be dynamically loaded -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Auth Modal -->
+    <div class="modal" id="authModal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content modal-auth">
+            <button class="modal-close" aria-label="Close modal">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+            <div class="auth-container">
+                <h2 class="auth-title">Welcome Back</h2>
+                <p class="auth-subtitle">Sign in to continue your learning journey</p>
+                <form class="auth-form" id="authForm">
+                    <div class="form-group">
+                        <label class="form-label">Email</label>
+                        <input type="email" class="form-input" placeholder="your@email.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Password</label>
+                        <input type="password" class="form-input" placeholder="••••••••" required>
+                    </div>
+                    <button type="submit" class="btn-primary btn-full">Sign In</button>
+                </form>
+                <p class="auth-footer">Don't have an account? <a href="#" class="auth-link">Sign up</a></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <div class="toast-content">
+            <svg class="toast-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+            <span class="toast-message">Action completed successfully</span>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
